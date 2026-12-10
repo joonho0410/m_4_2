@@ -1,0 +1,48 @@
+===== 2026-12-10 08:53:14 =====
+agent     7234  7227  6 08:53 ?        00:00:00 /opt/app/agent-leak-app-arm64
+agent     7236  7234  2 08:53 ?        00:00:00 /opt/app/agent-leak-app-arm64
+  PID  PPID   LWP STAT  NI %CPU   RSS WCHAN                      TIME COMMAND
+ 7236  7234  7236 SN    10  2.1 16756 do_select              00:00:00 agent-leak-app-
+top - 08:53:14 up 24 min,  0 user,  load average: 0.19, 0.21, 0.16
+Threads:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  1.1 sy,  0.0 ni, 98.9 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3919.4 total,   3042.8 free,    530.4 used,    489.4 buff/cache     
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   3389.0 avail Mem 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 7236 agent     30  10   22344  16756   8564 S   0.0   0.4   0:00.02 agent-lea+
+===== 2026-12-10 08:53:24 =====
+agent     7234  7227  0 08:53 ?        00:00:00 /opt/app/agent-leak-app-arm64
+agent     7236  7234  0 08:53 ?        00:00:00 /opt/app/agent-leak-app-arm64
+  PID  PPID   LWP STAT  NI %CPU   RSS WCHAN                      TIME COMMAND
+ 7236  7234  7236 SN    10  0.5 16884 do_select              00:00:00 agent-leak-app-
+top - 08:53:24 up 24 min,  0 user,  load average: 0.16, 0.20, 0.16
+Threads:   1 total,   1 running,   0 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3919.4 total,   3047.6 free,    525.6 used,    489.4 buff/cache     
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   3393.8 avail Mem 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 7236 agent     30  10   23368  16884   8564 R   0.0   0.4   0:00.06 agent-lea+
+===== 2026-12-10 08:53:34 =====
+agent     7234  7227  0 08:53 ?        00:00:00 /opt/app/agent-leak-app-arm64
+agent     7236  7234  0 08:53 ?        00:00:00 /opt/app/agent-leak-app-arm64
+  PID  PPID   LWP STAT  NI %CPU   RSS WCHAN                      TIME COMMAND
+ 7236  7234  7236 SN    10  0.7 16884 do_select              00:00:00 agent-leak-app-
+top - 08:53:35 up 24 min,  0 user,  load average: 0.13, 0.19, 0.16
+Threads:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3919.4 total,   3054.8 free,    518.4 used,    489.4 buff/cache     
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   3401.0 avail Mem 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 7236 agent     30  10   23368  16884   8564 S   0.0   0.4   0:00.17 agent-lea+
+===== 2026-12-10 08:53:45 =====
+agent     7234  7227  0 08:53 ?        00:00:00 /opt/app/agent-leak-app-arm64
+agent     7236  7234  0 08:53 ?        00:00:00 /opt/app/agent-leak-app-arm64
+  PID  PPID   LWP STAT  NI %CPU   RSS WCHAN                      TIME COMMAND
+ 7236  7234  7236 SN    10  0.9 16884 do_select              00:00:00 agent-leak-app-
+top - 08:53:45 up 24 min,  0 user,  load average: 0.25, 0.22, 0.16
+Threads:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3919.4 total,   3054.1 free,    519.1 used,    489.4 buff/cache     
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   3400.3 avail Mem 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 7236 agent     30  10   23368  16884   8564 S   0.0   0.4   0:00.29 agent-lea+

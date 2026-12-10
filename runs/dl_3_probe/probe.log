@@ -1,0 +1,50 @@
+===== 2026-12-10 09:04:43  (worker PID=12219, parent PID=12217)
+--- ps -ef | grep agent-leak-app
+agent    12208     0  0 09:04 ?        00:00:00 bash -lc  D=~/runs/dl_3_probe; rm -rf $D; mkdir -p $D; cd $D export AGENT_LOG_DIR=$D PYTHONUNBUFFERED=1 MEMORY_LIMIT=512 CPU_MAX_OCCUPY=50 MULTI_THREAD_ENABLE=true /opt/app/agent-leak-app-arm64 > app.out 2>&1 & APP=$! sleep 15 /opt/scripts/deadlock_probe.sh $D/agent_app.log 30 > probe.log 2>&1 W=$(pgrep -n agent-leak-app) echo "=== kill -TERM $W (worker)" >> probe.log; kill -TERM $W; sleep 2 echo "=== after SIGTERM:" >> probe.log; ps -ef | grep "[/]opt/app/agent-leak-app" >> probe.log || echo "no agent-leak-app process left" >> probe.log wait $APP; echo "parent exit code: $?" >> probe.log
+agent    12217 12208  0 09:04 ?        00:00:00 /opt/app/agent-leak-app-arm64
+agent    12219 12217  0 09:04 ?        00:00:00 /opt/app/agent-leak-app-arm64
+--- pstree -p 12217
+agent-leak-app-(12217)---agent-leak-app-(12219)-+-{agent-leak-app-}(12220)
+                                                `-{agent-leak-app-}(12221)
+--- ps -L (thread별 상태/WCHAN/CPU시간)
+  PID   LWP STAT %CPU   RSS WCHAN                      TIME COMMAND
+12219 12219 SNl   0.2 16760 futex_wait_queue       00:00:00 agent-leak-app-
+12219 12220 SNl   0.0 16760 futex_wait_queue       00:00:00 agent-leak-app-
+12219 12221 SNl   0.0 16760 futex_wait_queue       00:00:00 agent-leak-app-
+--- /proc/12219/task/*: thread별 컨텍스트 스위치 횟수와 상태
+TID 12219  state=S(sleeping)    wchan=futex_wait_queue   vol_ctxt=204    nonvol_ctxt=0
+TID 12220  state=S(sleeping)    wchan=futex_wait_queue   vol_ctxt=27     nonvol_ctxt=0
+TID 12221  state=S(sleeping)    wchan=futex_wait_queue   vol_ctxt=31     nonvol_ctxt=0
+--- /proc/12219/stat utime+stime(ticks): 3
+--- app log: size=1517 bytes, mtime=2026-12-10 09:04:37.375339508 +0000
+--- last log line: 2026-12-10 09:04:37,373 [INFO] [AgentWorker][Worker-Thread-1] WAITING for [Socket_Pool_B]... (Status: BLOCKED)
+--- listening sockets
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app-",pid=12219,fd=4))
+===== 2026-12-10 09:05:13  (worker PID=12219, parent PID=12217)
+--- ps -ef | grep agent-leak-app
+agent    12208     0  0 09:04 ?        00:00:00 bash -lc  D=~/runs/dl_3_probe; rm -rf $D; mkdir -p $D; cd $D export AGENT_LOG_DIR=$D PYTHONUNBUFFERED=1 MEMORY_LIMIT=512 CPU_MAX_OCCUPY=50 MULTI_THREAD_ENABLE=true /opt/app/agent-leak-app-arm64 > app.out 2>&1 & APP=$! sleep 15 /opt/scripts/deadlock_probe.sh $D/agent_app.log 30 > probe.log 2>&1 W=$(pgrep -n agent-leak-app) echo "=== kill -TERM $W (worker)" >> probe.log; kill -TERM $W; sleep 2 echo "=== after SIGTERM:" >> probe.log; ps -ef | grep "[/]opt/app/agent-leak-app" >> probe.log || echo "no agent-leak-app process left" >> probe.log wait $APP; echo "parent exit code: $?" >> probe.log
+agent    12217 12208  0 09:04 ?        00:00:00 /opt/app/agent-leak-app-arm64
+agent    12219 12217  0 09:04 ?        00:00:00 /opt/app/agent-leak-app-arm64
+--- pstree -p 12217
+agent-leak-app-(12217)---agent-leak-app-(12219)-+-{agent-leak-app-}(12220)
+                                                `-{agent-leak-app-}(12221)
+--- ps -L (thread별 상태/WCHAN/CPU시간)
+  PID   LWP STAT %CPU   RSS WCHAN                      TIME COMMAND
+12219 12219 SNl   0.0 16760 futex_wait_queue       00:00:00 agent-leak-app-
+12219 12220 SNl   0.0 16760 futex_wait_queue       00:00:00 agent-leak-app-
+12219 12221 SNl   0.0 16760 futex_wait_queue       00:00:00 agent-leak-app-
+--- /proc/12219/task/*: thread별 컨텍스트 스위치 횟수와 상태
+TID 12219  state=S(sleeping)    wchan=futex_wait_queue   vol_ctxt=204    nonvol_ctxt=0
+TID 12220  state=S(sleeping)    wchan=futex_wait_queue   vol_ctxt=27     nonvol_ctxt=0
+TID 12221  state=S(sleeping)    wchan=futex_wait_queue   vol_ctxt=31     nonvol_ctxt=0
+--- /proc/12219/stat utime+stime(ticks): 3
+--- app log: size=1517 bytes, mtime=2026-12-10 09:04:37.375339508 +0000
+--- last log line: 2026-12-10 09:04:37,373 [INFO] [AgentWorker][Worker-Thread-1] WAITING for [Socket_Pool_B]... (Status: BLOCKED)
+--- listening sockets
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app-",pid=12219,fd=4))
+=== kill -TERM 12219 (worker)
+=== after SIGTERM:
+agent    12208     0  0 09:04 ?        00:00:00 bash -lc  D=~/runs/dl_3_probe; rm -rf $D; mkdir -p $D; cd $D export AGENT_LOG_DIR=$D PYTHONUNBUFFERED=1 MEMORY_LIMIT=512 CPU_MAX_OCCUPY=50 MULTI_THREAD_ENABLE=true /opt/app/agent-leak-app-arm64 > app.out 2>&1 & APP=$! sleep 15 /opt/scripts/deadlock_probe.sh $D/agent_app.log 30 > probe.log 2>&1 W=$(pgrep -n agent-leak-app) echo "=== kill -TERM $W (worker)" >> probe.log; kill -TERM $W; sleep 2 echo "=== after SIGTERM:" >> probe.log; ps -ef | grep "[/]opt/app/agent-leak-app" >> probe.log || echo "no agent-leak-app process left" >> probe.log wait $APP; echo "parent exit code: $?" >> probe.log
+parent exit code: 143

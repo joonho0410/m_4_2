@@ -1,0 +1,12 @@
+=== burners started: 8 x 'yes'
+top - 09:05:23 up 36 min,  0 user,  load average: 1.19, 1.02, 0.61
+Tasks:  13 total,   9 running,   4 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 25.0 us, 75.0 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3919.4 total,   2890.8 free,    535.8 used,    642.2 buff/cache     
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   3383.6 avail Mem 
+ENV: MEMORY_LIMIT=512 CPU_MAX_OCCUPY=100 MULTI_THREAD_ENABLE=false
+ENV: MEMORY_LIMIT=512 CPU_MAX_OCCUPY=100 MULTI_THREAD_ENABLE=false
+START: 2026-12-10 09:05:23
+END:   2026-12-10 09:06:11
+EXIT_CODE: 143 (signal 15: TERM)
+SURVIVAL_SECONDS: 44.4

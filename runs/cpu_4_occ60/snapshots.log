@@ -1,0 +1,36 @@
+===== 2026-12-10 08:54:28 =====
+agent     7900  7893  5 08:54 ?        00:00:00 /opt/app/agent-leak-app-arm64
+agent     7902  7900  3 08:54 ?        00:00:00 /opt/app/agent-leak-app-arm64
+  PID  PPID   LWP STAT  NI %CPU   RSS WCHAN                      TIME COMMAND
+ 7902  7900  7902 SN    10  3.1 16760 do_select              00:00:00 agent-leak-app-
+top - 08:54:28 up 25 min,  0 user,  load average: 0.92, 0.39, 0.23
+Threads:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 11.2 us,  1.2 sy,  0.0 ni, 87.5 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3919.4 total,   2664.2 free,    713.1 used,    691.7 buff/cache     
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   3206.3 avail Mem 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 7902 agent     30  10   22344  16760   8568 S   0.0   0.4   0:00.03 agent-lea+
+===== 2026-12-10 08:54:38 =====
+agent     7900  7893  0 08:54 ?        00:00:00 /opt/app/agent-leak-app-arm64
+agent     7902  7900  0 08:54 ?        00:00:00 /opt/app/agent-leak-app-arm64
+  PID  PPID   LWP STAT  NI %CPU   RSS WCHAN                      TIME COMMAND
+ 7902  7900  7902 SN    10  0.4 16888 do_select              00:00:00 agent-leak-app-
+top - 08:54:38 up 25 min,  0 user,  load average: 1.07, 0.44, 0.25
+Threads:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  3.7 us,  1.2 sy,  0.0 ni, 95.1 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3919.4 total,   2798.3 free,    602.1 used,    668.7 buff/cache     
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   3317.3 avail Mem 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 7902 agent     30  10   23368  16888   8568 S   0.0   0.4   0:00.05 agent-lea+
+===== 2026-12-10 08:54:48 =====
+agent     7900  7893  0 08:54 ?        00:00:00 /opt/app/agent-leak-app-arm64
+agent     7902  7900  0 08:54 ?        00:00:00 /opt/app/agent-leak-app-arm64
+  PID  PPID   LWP STAT  NI %CPU   RSS WCHAN                      TIME COMMAND
+ 7902  7900  7902 SN    10  0.7 16888 do_select              00:00:00 agent-leak-app-
+top - 08:54:49 up 25 min,  0 user,  load average: 0.99, 0.45, 0.25
+Threads:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  1.2 sy,  0.0 ni, 98.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3919.4 total,   2790.7 free,    609.7 used,    668.7 buff/cache     
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   3309.7 avail Mem 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 7902 agent     30  10   23368  16888   8568 S   0.0   0.4   0:00.17 agent-lea+

@@ -1,0 +1,204 @@
+===== 2026-12-10 09:02:17 =====
+agent    11296 11289  6 09:02 ?        00:00:00 /opt/app/agent-leak-app-arm64
+agent    11298 11296  2 09:02 ?        00:00:00 /opt/app/agent-leak-app-arm64
+  PID  PPID   LWP STAT  NI %CPU   RSS WCHAN                      TIME COMMAND
+11298 11296 11298 SN    10  2.1 16756 do_select              00:00:00 agent-leak-app-
+top - 09:02:17 up 33 min,  0 user,  load average: 0.94, 0.79, 0.46
+Threads:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3919.4 total,   2889.0 free,    524.8 used,    655.1 buff/cache     
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   3394.6 avail Mem 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+11298 agent     30  10   22344  16756   8564 S   0.0   0.4   0:00.02 agent-lea+
+===== 2026-12-10 09:02:27 =====
+agent    11296 11289  0 09:02 ?        00:00:00 /opt/app/agent-leak-app-arm64
+agent    11298 11296  1 09:02 ?        00:00:00 /opt/app/agent-leak-app-arm64
+  PID  PPID   LWP STAT  NI %CPU   RSS WCHAN                      TIME COMMAND
+11298 11296 11298 SNl   10  0.3 93724 futex_wait_queue       00:00:00 agent-leak-app-
+11298 11296 11327 SNl   10  0.3 93724 do_select              00:00:00 agent-leak-app-
+11298 11296 11328 SNl   10  0.3 93724 do_select              00:00:00 agent-leak-app-
+top - 09:02:27 up 33 min,  0 user,  load average: 0.79, 0.76, 0.46
+Threads:   3 total,   0 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3919.4 total,   2822.0 free,    591.8 used,    655.1 buff/cache     
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   3327.6 avail Mem 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+11298 agent     30  10  246740  93724   8564 S   0.0   2.3   0:00.04 agent-lea+
+11327 agent     30  10  246740  93724   8564 S   0.0   2.3   0:00.03 agent-lea+
+11328 agent     30  10  246740  93724   8564 S   0.0   2.3   0:00.03 agent-lea+
+===== 2026-12-10 09:02:37 =====
+agent    11296 11289  0 09:02 ?        00:00:00 /opt/app/agent-leak-app-arm64
+agent    11298 11296  1 09:02 ?        00:00:00 /opt/app/agent-leak-app-arm64
+  PID  PPID   LWP STAT  NI %CPU   RSS WCHAN                      TIME COMMAND
+11298 11296 11298 SNl   10  0.1 196228 futex_wait_queue      00:00:00 agent-leak-app-
+11298 11296 11327 SNl   10  0.4 196228 do_select             00:00:00 agent-leak-app-
+11298 11296 11328 SNl   10  0.6 196228 do_select             00:00:00 agent-leak-app-
+top - 09:02:37 up 33 min,  0 user,  load average: 1.27, 0.87, 0.50
+Threads:   3 total,   1 running,   2 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3919.4 total,   2714.2 free,    699.6 used,    655.1 buff/cache     
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   3219.8 avail Mem 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+11328 agent     30  10  349156 196228   8564 R  18.2   4.9   0:00.14 agent-lea+
+11298 agent     30  10  349156 196228   8564 S   0.0   4.9   0:00.04 agent-lea+
+11327 agent     30  10  349156 196228   8564 S   0.0   4.9   0:00.09 agent-lea+
+===== 2026-12-10 09:02:47 =====
+agent    11296 11289  0 09:02 ?        00:00:00 /opt/app/agent-leak-app-arm64
+agent    11298 11296  1 09:02 ?        00:00:00 /opt/app/agent-leak-app-arm64
+  PID  PPID   LWP STAT  NI %CPU   RSS WCHAN                      TIME COMMAND
+11298 11296 11298 SNl   10  0.1 273040 futex_wait_queue      00:00:00 agent-leak-app-
+11298 11296 11327 SNl   10  0.5 273040 do_select             00:00:00 agent-leak-app-
+11298 11296 11328 SNl   10  1.0 273040 do_select             00:00:00 agent-leak-app-
+top - 09:02:48 up 33 min,  0 user,  load average: 1.07, 0.84, 0.49
+Threads:   3 total,   0 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3919.4 total,   2638.7 free,    775.1 used,    655.1 buff/cache     
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   3144.3 avail Mem 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+11298 agent     30  10  425968 273040   8564 S   0.0   6.8   0:00.04 agent-lea+
+11327 agent     30  10  425968 273040   8564 S   0.0   6.8   0:00.15 agent-lea+
+11328 agent     30  10  425968 273040   8564 S   0.0   6.8   0:00.30 agent-lea+
+===== 2026-12-10 09:02:58 =====
+agent    11296 11289  0 09:02 ?        00:00:00 /opt/app/agent-leak-app-arm64
+agent    11298 11296  1 09:02 ?        00:00:00 /opt/app/agent-leak-app-arm64
+  PID  PPID   LWP STAT  NI %CPU   RSS WCHAN                      TIME COMMAND
+11298 11296 11298 SNl   10  0.0 349852 futex_wait_queue      00:00:00 agent-leak-app-
+11298 11296 11327 SNl   10  0.4 349852 do_select             00:00:00 agent-leak-app-
+11298 11296 11328 SNl   10  1.1 349852 do_select             00:00:00 agent-leak-app-
+top - 09:02:58 up 34 min,  0 user,  load average: 0.98, 0.83, 0.49
+Threads:   3 total,   0 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3919.4 total,   2561.5 free,    852.3 used,    655.1 buff/cache     
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   3067.1 avail Mem 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+11298 agent     30  10  502780 349852   8564 S   0.0   8.7   0:00.04 agent-lea+
+11327 agent     30  10  502780 349852   8564 S   0.0   8.7   0:00.19 agent-lea+
+11328 agent     30  10  502780 349852   8564 S   0.0   8.7   0:00.44 agent-lea+
+===== 2026-12-10 09:03:08 =====
+agent    11296 11289  0 09:02 ?        00:00:00 /opt/app/agent-leak-app-arm64
+agent    11298 11296  1 09:02 ?        00:00:00 /opt/app/agent-leak-app-arm64
+  PID  PPID   LWP STAT  NI %CPU   RSS WCHAN                      TIME COMMAND
+11298 11296 11298 SNl   10  0.0 452268 futex_wait_queue      00:00:00 agent-leak-app-
+11298 11296 11327 SNl   10  0.5 452268 do_select             00:00:00 agent-leak-app-
+11298 11296 11328 SNl   10  1.0 452268 do_select             00:00:00 agent-leak-app-
+top - 09:03:08 up 34 min,  0 user,  load average: 0.98, 0.83, 0.49
+Threads:   3 total,   0 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  1.1 sy,  0.0 ni, 98.9 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3919.4 total,   2459.1 free,    954.7 used,    655.1 buff/cache     
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   2964.7 avail Mem 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+11298 agent     30  10  605196 452268   8564 S   0.0  11.3   0:00.04 agent-lea+
+11327 agent     30  10  605196 452268   8564 S   0.0  11.3   0:00.25 agent-lea+
+11328 agent     30  10  605196 452268   8564 S   0.0  11.3   0:00.53 agent-lea+
+===== 2026-12-10 09:03:18 =====
+agent    11296 11289  0 09:02 ?        00:00:00 /opt/app/agent-leak-app-arm64
+agent    11298 11296  1 09:02 ?        00:00:00 /opt/app/agent-leak-app-arm64
+  PID  PPID   LWP STAT  NI %CPU   RSS WCHAN                      TIME COMMAND
+11298 11296 11298 SNl   10  0.0 529080 futex_wait_queue      00:00:00 agent-leak-app-
+11298 11296 11327 SNl   10  0.4 529080 do_select             00:00:00 agent-leak-app-
+11298 11296 11328 SNl   10  0.9 529080 do_select             00:00:00 agent-leak-app-
+top - 09:03:18 up 34 min,  0 user,  load average: 0.83, 0.80, 0.49
+Threads:   3 total,   0 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3919.4 total,   2386.2 free,   1027.6 used,    655.1 buff/cache     
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   2891.8 avail Mem 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+11298 agent     30  10  682008 529080   8564 S   0.0  13.2   0:00.04 agent-lea+
+11327 agent     30  10  682008 529080   8564 S   0.0  13.2   0:00.28 agent-lea+
+11328 agent     30  10  682008 529080   8564 S   0.0  13.2   0:00.59 agent-lea+
+===== 2026-12-10 09:03:28 =====
+agent    11296 11289  0 09:02 ?        00:00:00 /opt/app/agent-leak-app-arm64
+agent    11298 11296  1 09:02 ?        00:00:01 /opt/app/agent-leak-app-arm64
+  PID  PPID   LWP STAT  NI %CPU   RSS WCHAN                      TIME COMMAND
+11298 11296 11298 SNl   10  0.0 68196 futex_wait_queue       00:00:00 agent-leak-app-
+11298 11296 11327 SNl   10  0.5 68196 do_select              00:00:00 agent-leak-app-
+11298 11296 11328 SNl   10  0.9 68196 do_select              00:00:00 agent-leak-app-
+top - 09:03:29 up 34 min,  0 user,  load average: 0.70, 0.78, 0.48
+Threads:   3 total,   0 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  2.2 sy,  0.0 ni, 97.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3919.4 total,   2819.4 free,    594.4 used,    655.1 buff/cache     
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   3325.0 avail Mem 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+11298 agent     30  10  169928  68196   8564 S   0.0   1.7   0:00.04 agent-lea+
+11327 agent     30  10  169928  68196   8564 S   0.0   1.7   0:00.35 agent-lea+
+11328 agent     30  10  169928  68196   8564 S   0.0   1.7   0:00.67 agent-lea+
+===== 2026-12-10 09:03:39 =====
+agent    11296 11289  0 09:02 ?        00:00:00 /opt/app/agent-leak-app-arm64
+agent    11298 11296  1 09:02 ?        00:00:01 /opt/app/agent-leak-app-arm64
+  PID  PPID   LWP STAT  NI %CPU   RSS WCHAN                      TIME COMMAND
+11298 11296 11298 SNl   10  0.0 145008 futex_wait_queue      00:00:00 agent-leak-app-
+11298 11296 11327 SNl   10  0.4 145008 do_select             00:00:00 agent-leak-app-
+11298 11296 11328 SNl   10  1.0 145008 do_select             00:00:00 agent-leak-app-
+top - 09:03:39 up 34 min,  0 user,  load average: 1.48, 0.95, 0.54
+Threads:   3 total,   0 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  1.2 sy,  0.0 ni, 98.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3919.4 total,   2739.8 free,    674.0 used,    655.1 buff/cache     
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   3245.5 avail Mem 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+11298 agent     30  10  301000 145008   8564 S   0.0   3.6   0:00.04 agent-lea+
+11327 agent     30  10  301000 145008   8564 S   0.0   3.6   0:00.39 agent-lea+
+11328 agent     30  10  301000 145008   8564 S   0.0   3.6   0:00.82 agent-lea+
+===== 2026-12-10 09:03:49 =====
+agent    11296 11289  0 09:02 ?        00:00:00 /opt/app/agent-leak-app-arm64
+agent    11298 11296  1 09:02 ?        00:00:01 /opt/app/agent-leak-app-arm64
+  PID  PPID   LWP STAT  NI %CPU   RSS WCHAN                      TIME COMMAND
+11298 11296 11298 SNl   10  0.0 247416 futex_wait_queue      00:00:00 agent-leak-app-
+11298 11296 11327 SNl   10  0.4 247416 do_select             00:00:00 agent-leak-app-
+11298 11296 11328 SNl   10  1.0 247416 do_select             00:00:00 agent-leak-app-
+top - 09:03:49 up 34 min,  0 user,  load average: 1.49, 0.97, 0.55
+Threads:   3 total,   0 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3919.4 total,   2645.5 free,    768.3 used,    655.1 buff/cache     
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   3151.1 avail Mem 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+11298 agent     30  10  432072 247416   8564 S   0.0   6.2   0:00.04 agent-lea+
+11327 agent     30  10  432072 247416   8564 S   0.0   6.2   0:00.45 agent-lea+
+11328 agent     30  10  432072 247416   8564 S   0.0   6.2   0:00.94 agent-lea+
+===== 2026-12-10 09:03:59 =====
+agent    11296 11289  0 09:02 ?        00:00:00 /opt/app/agent-leak-app-arm64
+agent    11298 11296  1 09:02 ?        00:00:01 /opt/app/agent-leak-app-arm64
+  PID  PPID   LWP STAT  NI %CPU   RSS WCHAN                      TIME COMMAND
+11298 11296 11298 SNl   10  0.0 324220 futex_wait_queue      00:00:00 agent-leak-app-
+11298 11296 11327 SNl   10  0.4 324220 do_select             00:00:00 agent-leak-app-
+11298 11296 11328 SNl   10  1.0 324220 do_select             00:00:01 agent-leak-app-
+top - 09:04:00 up 35 min,  0 user,  load average: 1.26, 0.93, 0.55
+Threads:   3 total,   0 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3919.4 total,   2572.2 free,    841.6 used,    655.1 buff/cache     
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   3077.8 avail Mem 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+11298 agent     30  10  497608 324220   8564 S   0.0   8.1   0:00.04 agent-lea+
+11327 agent     30  10  497608 324220   8564 S   0.0   8.1   0:00.49 agent-lea+
+11328 agent     30  10  497608 324220   8564 S   0.0   8.1   0:01.01 agent-lea+
+===== 2026-12-10 09:04:10 =====
+agent    11296 11289  0 09:02 ?        00:00:00 /opt/app/agent-leak-app-arm64
+agent    11298 11296  1 09:02 ?        00:00:01 /opt/app/agent-leak-app-arm64
+  PID  PPID   LWP STAT  NI %CPU   RSS WCHAN                      TIME COMMAND
+11298 11296 11298 SNl   10  0.0 401028 futex_wait_queue      00:00:00 agent-leak-app-
+11298 11296 11327 SNl   10  0.4 401028 do_select             00:00:00 agent-leak-app-
+11298 11296 11328 SNl   10  0.9 401028 do_select             00:00:01 agent-leak-app-
+top - 09:04:10 up 35 min,  0 user,  load average: 1.14, 0.92, 0.55
+Threads:   3 total,   1 running,   2 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3919.4 total,   2499.5 free,    914.3 used,    655.1 buff/cache     
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   3005.1 avail Mem 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+11298 agent     30  10  628680 401156   8564 S   0.0  10.0   0:00.04 agent-lea+
+11327 agent     30  10  628680 401156   8564 R   0.0  10.0   0:00.54 agent-lea+
+11328 agent     30  10  628680 401284   8564 S   0.0  10.0   0:01.04 agent-lea+
+===== 2026-12-10 09:04:16 =====
+agent    11296 11289  0 09:02 ?        00:00:00 /opt/app/agent-leak-app-arm64
+agent    11298 11296  1 09:02 ?        00:00:01 /opt/app/agent-leak-app-arm64
+  PID  PPID   LWP STAT  NI %CPU   RSS WCHAN                      TIME COMMAND
+11298 11296 11298 SNl   10  0.0 452256 futex_wait_queue      00:00:00 agent-leak-app-
+11298 11296 11327 SNl   10  0.4 452256 do_select             00:00:00 agent-leak-app-
+11298 11296 11328 SNl   10  0.9 452256 do_select             00:00:01 agent-leak-app-
+top - 09:04:16 up 35 min,  0 user,  load average: 1.05, 0.91, 0.55
+Threads:   3 total,   0 running,   3 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  1.1 sy,  0.0 ni, 98.9 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3919.4 total,   2425.9 free,    987.8 used,    655.1 buff/cache     
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   2931.6 avail Mem 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+11298 agent     30  10  694216 477856   8564 S   0.0  11.9   0:00.04 agent-lea+
+11327 agent     30  10  694216 477856   8564 S   0.0  11.9   0:00.57 agent-lea+
+11328 agent     30  10  694216 477856   8564 S   0.0  11.9   0:01.09 agent-lea+

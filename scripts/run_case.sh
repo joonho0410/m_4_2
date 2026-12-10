@@ -11,7 +11,7 @@ for kv in "$@"; do export "$kv"; done
 echo "ENV: MEMORY_LIMIT=$MEMORY_LIMIT CPU_MAX_OCCUPY=$CPU_MAX_OCCUPY MULTI_THREAD_ENABLE=$MULTI_THREAD_ENABLE" | tee result.txt
 
 START=$(date +%s.%N); echo "START: $(date '+%F %T')" >> result.txt
-/opt/app/agent-leak-app-arm64 > app.out 2>&1 &
+/opt/app/${APP_BIN:-agent-leak-app-arm64} > app.out 2>&1 &
 APP=$!
 sleep 1
 /opt/scripts/monitor.sh agent-leak-app 2 "$DIR/monitor.log" > /dev/null 2>&1 &

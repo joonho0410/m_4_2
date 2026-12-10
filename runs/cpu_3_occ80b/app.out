@@ -1,0 +1,42 @@
+>>> Starting Agent Boot Sequence...
+[1/6] Checking User Account               [OK]
+   ... Running as service user 'agent' (uid=1001)
+[2/6] Verifying Environment Variables     [OK]
+   ... All required Envs correct
+[3/6] Checking Required Files             [OK]
+   ... Verified 'secret.key' with correct key string.
+[4/6] Checking Port Availability          [OK]
+   ... Port 15034 is available.
+[5/6] Verifying Log Permission            [OK]
+   ... Log directory is writable: /home/agent/runs/cpu_3_occ80b
+[6/6] Verifying Mission Environment       [OK]
+   ... MEMORY_LIMIT=512MB, CPU_MAX_OCCUPY=80%, MULTI_THREAD_ENABLE=False
+------------------------------------------------------------
+All Boot Checks Passed!
+Agent READY
+2026-12-10 08:53:50,516 [INFO] [SafetyGuard] Process priority lowered (nice=10).
+2026-12-10 08:53:50,516 [INFO] Agent listening at port 15034
+
+==================================================
+ [ Agent Initiate ] Resource Check 
+==================================================
+ [ MEMORY ] Limit: 512MB 		[ OK ]
+ [ CPU    ] Limit: 80%  		[ WARNING: Recommend Under 50% ]
+ [ THREAD ] Concurrency: False 		[ OK ]
+--------------------------------------------------
+ >>> SYSTEM STATUS: STABLE. STARTING WORKLOAD MONITORING...
+==================================================
+
+2026-12-10 08:53:52,532 [INFO] [CpuWorker] Started. Maximum CPU Limit: 80%
+2026-12-10 08:53:52,535 [INFO] [CpuWorker] Current Load: 5.00%
+2026-12-10 08:53:55,652 [INFO] [CpuWorker] Current Load: 5.36%
+2026-12-10 08:53:58,774 [INFO] [CpuWorker] Current Load: 11.93%
+2026-12-10 08:54:01,900 [INFO] [CpuWorker] Current Load: 15.23%
+2026-12-10 08:54:05,008 [INFO] [CpuWorker] Current Load: 24.65%
+2026-12-10 08:54:08,133 [INFO] [CpuWorker] Current Load: 28.25%
+2026-12-10 08:54:11,264 [INFO] [CpuWorker] Current Load: 32.10%
+2026-12-10 08:54:14,390 [INFO] [CpuWorker] Current Load: 37.16%
+2026-12-10 08:54:17,497 [INFO] [CpuWorker] Current Load: 45.30%
+2026-12-10 08:54:20,602 [INFO] [CpuWorker] Current Load: 49.93%
+2026-12-10 08:54:23,717 [INFO] [CpuWorker] Current Load: 59.82%
+2026-12-10 08:54:23,822 [CRITICAL] [CpuWorker] CPU Threshold Violated! (59.82000000000001%).

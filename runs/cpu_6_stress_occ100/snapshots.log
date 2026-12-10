@@ -1,0 +1,60 @@
+===== 2026-12-10 09:05:24 =====
+agent    12308 12301  7 09:05 ?        00:00:00 /opt/app/agent-leak-app-arm64
+agent    12310 12308  7 09:05 ?        00:00:00 /opt/app/agent-leak-app-arm64
+  PID  PPID   LWP STAT  NI %CPU   RSS WCHAN                      TIME COMMAND
+12310 12308 12310 SN    10  7.3 16760 do_select              00:00:00 agent-leak-app-
+top - 09:05:25 up 36 min,  0 user,  load average: 1.19, 1.02, 0.61
+Threads:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 25.6 us, 74.4 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3919.4 total,   2874.7 free,    538.9 used,    655.4 buff/cache     
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   3380.5 avail Mem 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+12310 agent     30  10   22344  16760   8568 S   0.0   0.4   0:00.06 agent-lea+
+===== 2026-12-10 09:05:35 =====
+agent    12308 12301  0 09:05 ?        00:00:00 /opt/app/agent-leak-app-arm64
+agent    12310 12308  0 09:05 ?        00:00:00 /opt/app/agent-leak-app-arm64
+  PID  PPID   LWP STAT  NI %CPU   RSS WCHAN                      TIME COMMAND
+12310 12308 12310 SN    10  0.7 16888 do_select              00:00:00 agent-leak-app-
+top - 09:05:35 up 36 min,  0 user,  load average: 3.00, 1.43, 0.75
+Threads:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 23.8 us, 76.2 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3919.4 total,   2861.3 free,    552.4 used,    655.4 buff/cache     
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   3367.0 avail Mem 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+12310 agent     30  10   22344  16888   8568 S   0.0   0.4   0:00.08 agent-lea+
+===== 2026-12-10 09:05:45 =====
+agent    12308 12301  0 09:05 ?        00:00:00 /opt/app/agent-leak-app-arm64
+agent    12310 12308  0 09:05 ?        00:00:00 /opt/app/agent-leak-app-arm64
+  PID  PPID   LWP STAT  NI %CPU   RSS WCHAN                      TIME COMMAND
+12310 12308 12310 SN    10  0.4 16888 do_select              00:00:00 agent-leak-app-
+top - 09:05:45 up 36 min,  0 user,  load average: 3.77, 1.64, 0.83
+Threads:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 24.4 us, 75.6 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3919.4 total,   2859.9 free,    553.7 used,    655.4 buff/cache     
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   3365.7 avail Mem 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+12310 agent     30  10   22344  16888   8568 S   0.0   0.4   0:00.09 agent-lea+
+===== 2026-12-10 09:05:55 =====
+agent    12308 12301  0 09:05 ?        00:00:00 /opt/app/agent-leak-app-arm64
+agent    12310 12308  0 09:05 ?        00:00:00 /opt/app/agent-leak-app-arm64
+  PID  PPID   LWP STAT  NI %CPU   RSS WCHAN                      TIME COMMAND
+12310 12308 12310 SN    10  0.3 16888 do_select              00:00:00 agent-leak-app-
+top - 09:05:55 up 37 min,  0 user,  load average: 4.42, 1.85, 0.91
+Threads:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 23.7 us, 76.3 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3919.4 total,   2864.4 free,    549.2 used,    655.3 buff/cache     
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   3370.2 avail Mem 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+12310 agent     30  10   22344  16888   8568 S   0.0   0.4   0:00.11 agent-lea+
+===== 2026-12-10 09:06:05 =====
+agent    12308 12301  0 09:05 ?        00:00:00 /opt/app/agent-leak-app-arm64
+agent    12310 12308  0 09:05 ?        00:00:00 /opt/app/agent-leak-app-arm64
+  PID  PPID   LWP STAT  NI %CPU   RSS WCHAN                      TIME COMMAND
+12310 12308 12310 SN    10  0.3 16888 do_select              00:00:00 agent-leak-app-
+top - 09:06:06 up 37 min,  0 user,  load average: 4.97, 2.06, 0.98
+Threads:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 22.2 us, 77.8 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3919.4 total,   2867.7 free,    546.0 used,    655.3 buff/cache     
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   3373.4 avail Mem 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+12310 agent     30  10   22344  16888   8568 S   0.0   0.4   0:00.14 agent-lea+
