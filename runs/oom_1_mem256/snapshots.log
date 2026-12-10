@@ -1,0 +1,48 @@
+===== 2026-12-10 08:36:40 =====
+agent       28    21  5 08:36 ?        00:00:00 /opt/app/agent-leak-app-arm64
+agent       30    28  2 08:36 ?        00:00:00 /opt/app/agent-leak-app-arm64
+  PID  PPID   LWP STAT  NI %CPU   RSS WCHAN                      TIME COMMAND
+   30    28    30 SN    10  2.1 16760 do_select              00:00:00 agent-leak-app-
+top - 08:36:40 up 7 min,  0 user,  load average: 0.20, 0.19, 0.10
+Threads:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  1.2 sy,  0.0 ni, 98.8 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3919.4 total,   3069.0 free,    505.3 used,    488.2 buff/cache     
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   3414.1 avail Mem 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   30 agent     30  10   22344  16760   8568 S   0.0   0.4   0:00.02 agent-lea+
+===== 2026-12-10 08:36:50 =====
+agent       28    21  0 08:36 ?        00:00:00 /opt/app/agent-leak-app-arm64
+agent       30    28  0 08:36 ?        00:00:00 /opt/app/agent-leak-app-arm64
+  PID  PPID   LWP STAT  NI %CPU   RSS WCHAN                      TIME COMMAND
+   30    28    30 SN    10  0.6 119248 do_select             00:00:00 agent-leak-app-
+top - 08:36:51 up 8 min,  0 user,  load average: 0.17, 0.18, 0.09
+Threads:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3919.4 total,   2968.5 free,    605.8 used,    488.2 buff/cache     
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   3313.6 avail Mem 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   30 agent     30  10  124760 119248   8568 S   0.0   3.0   0:00.07 agent-lea+
+===== 2026-12-10 08:37:01 =====
+agent       28    21  0 08:36 ?        00:00:00 /opt/app/agent-leak-app-arm64
+agent       30    28  0 08:36 ?        00:00:00 /opt/app/agent-leak-app-arm64
+  PID  PPID   LWP STAT  NI %CPU   RSS WCHAN                      TIME COMMAND
+   30    28    30 SN    10  0.5 196060 do_select             00:00:00 agent-leak-app-
+top - 08:37:01 up 8 min,  0 user,  load average: 0.30, 0.21, 0.10
+Threads:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3919.4 total,   2885.7 free,    688.6 used,    488.2 buff/cache     
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   3230.8 avail Mem 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   30 agent     30  10  201572 196060   8568 S   0.0   4.9   0:00.11 agent-lea+
+===== 2026-12-10 08:37:11 =====
+agent       28    21  0 08:36 ?        00:00:00 /opt/app/agent-leak-app-arm64
+agent       30    28  0 08:36 ?        00:00:00 /opt/app/agent-leak-app-arm64
+  PID  PPID   LWP STAT  NI %CPU   RSS WCHAN                      TIME COMMAND
+   30    28    30 SN    10  0.5 272872 do_select             00:00:00 agent-leak-app-
+top - 08:37:11 up 8 min,  0 user,  load average: 0.34, 0.22, 0.11
+Threads:   1 total,   0 running,   1 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3919.4 total,   2811.3 free,    763.0 used,    488.2 buff/cache     
+MiB Swap:   1024.0 total,   1024.0 free,      0.0 used.   3156.5 avail Mem 
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   30 agent     30  10  278384 272872   8568 S   0.0   6.8   0:00.16 agent-lea+

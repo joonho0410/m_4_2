@@ -1,0 +1,42 @@
+>>> Starting Agent Boot Sequence...
+[1/6] Checking User Account               [OK]
+   ... Running as service user 'agent' (uid=1001)
+[2/6] Verifying Environment Variables     [OK]
+   ... All required Envs correct
+[3/6] Checking Required Files             [OK]
+   ... Verified 'secret.key' with correct key string.
+[4/6] Checking Port Availability          [OK]
+   ... Port 15034 is available.
+[5/6] Verifying Log Permission            [OK]
+   ... Log directory is writable: /home/agent/runs/oom_1_mem256
+[6/6] Verifying Mission Environment       [OK]
+   ... MEMORY_LIMIT=256MB, CPU_MAX_OCCUPY=50%, MULTI_THREAD_ENABLE=False
+------------------------------------------------------------
+All Boot Checks Passed!
+Agent READY
+2026-12-10 08:36:39,632 [INFO] [SafetyGuard] Process priority lowered (nice=10).
+2026-12-10 08:36:39,633 [INFO] Agent listening at port 15034
+
+==================================================
+ [ Agent Initiate ] Resource Check 
+==================================================
+ [ MEMORY ] Limit: 256MB 		[ WARNING: Recommend Over 256MB ]
+ [ CPU    ] Limit: 50%  		[ OK ]
+ [ THREAD ] Concurrency: False 		[ OK ]
+--------------------------------------------------
+ >>> SYSTEM STATUS: STABLE. STARTING WORKLOAD MONITORING...
+==================================================
+
+2026-12-10 08:36:41,660 [INFO] [MemoryWorker] Current Heap: 25MB
+2026-12-10 08:36:44,696 [INFO] [MemoryWorker] Current Heap: 50MB
+2026-12-10 08:36:47,726 [INFO] [MemoryWorker] Current Heap: 75MB
+2026-12-10 08:36:50,760 [INFO] [MemoryWorker] Current Heap: 100MB
+2026-12-10 08:36:53,792 [INFO] [MemoryWorker] Current Heap: 125MB
+2026-12-10 08:36:56,806 [INFO] [MemoryWorker] Current Heap: 150MB
+2026-12-10 08:36:59,828 [INFO] [MemoryWorker] Current Heap: 175MB
+2026-12-10 08:37:02,862 [INFO] [MemoryWorker] Current Heap: 200MB
+2026-12-10 08:37:05,896 [INFO] [MemoryWorker] Current Heap: 225MB
+2026-12-10 08:37:08,932 [INFO] [MemoryWorker] Current Heap: 250MB
+2026-12-10 08:37:11,958 [INFO] [MemoryWorker] Current Heap: 275MB
+2026-12-10 08:37:11,959 [CRITICAL] [MemoryGuard] Memory limit exceeded (275MB >= 256MB) / (Recommend Over 256MB)
+2026-12-10 08:37:11,960 [CRITICAL] [MemoryGuard] Self-terminating process 30 to prevent system instability.
